@@ -1,0 +1,38 @@
+### Info
+GET http://localhost:8080/api/info
+
+### All customers
+GET http://localhost:8080/api/customers
+
+### By id
+GET http://localhost:8080/api/customers/1
+
+### Not found (404)
+GET http://localhost:8080/api/customers/999
+
+### Filter by name
+GET http://localhost:8080/api/customers?name=Kim
+
+### Create (201)
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{"firstName": "John", "lastName": "Smith", "email": "john.smith@example.com"}
+
+### Bad request (400)
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{"firstName": "", "lastName": "Smith", "email": "bad"}
+
+### Update (200)
+PUT http://localhost:8080/api/customers/1
+Content-Type: application/json
+
+{"firstName": "Jack", "lastName": "Bauer", "email": "jack.new@example.com"}
+
+### Delete (204)
+DELETE http://localhost:8080/api/customers/2
+
+### Statistics (added by partner)
+GET http://localhost:8080/api/customers/statistics
